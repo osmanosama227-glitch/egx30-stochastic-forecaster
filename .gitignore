@@ -1,0 +1,15 @@
+# Python / Streamlit
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+# Local environments and artefacts
+.venv/
+venv/
+.env
+*.zip
+*.log
+.DS_Store
+# Generated reports/exports (regenerable from the app)
+*.pdf
+exports/

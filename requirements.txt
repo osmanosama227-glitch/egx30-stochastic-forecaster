@@ -1,0 +1,18 @@
+# EGX Market Intelligence & Stochastic Risk Platform — dependencies.
+# Versions below are the exact ones this codebase was tested against in this
+# session (audit + bugfix + backtest-engine work). Pinned rather than left
+# loose so a fresh install reproduces the same behavior verified here.
+#
+# Note on `arch`: it is technically optional at import time (common.py falls
+# back to GBM if the import fails), but without it the "GARCH" model silently
+# stops being GARCH and just becomes GBM again — install it.
+
+streamlit==1.60.0
+yfinance==1.5.2
+plotly==6.9.0
+scipy==1.17.1
+statsmodels==0.14.6
+arch==8.0.0
+pandas==3.0.2
+numpy==2.4.4
+reportlab==4.4.10

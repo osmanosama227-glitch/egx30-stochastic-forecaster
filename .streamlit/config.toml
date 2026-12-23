@@ -1,0 +1,19 @@
+[theme]
+# Matches the CSS custom properties in common.py's inject_css() — keep these
+# two in sync if the palette ever changes. This file is what themes native
+# widget chrome (sliders, checkboxes, progress bars, spinners, multiselect
+# chips, radio buttons) that the custom CSS doesn't reach; before this file
+# existed, every native widget silently used Streamlit's default red/pink
+# accent regardless of the app's own cyan/green/purple palette.
+base = "dark"
+primaryColor = "#00c8ff"
+backgroundColor = "#020408"
+secondaryBackgroundColor = "#0d1625"
+textColor = "#e8f4ff"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+headless = true
