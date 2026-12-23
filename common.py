@@ -196,6 +196,25 @@ def inject_css():
       color: var(--cyan) !important;
       fill: var(--cyan) !important;
     }
+    /* Material icon ligatures (expander arrow etc.) must keep their icon
+       font — the sidebar Inter rule above otherwise renders the raw
+       ligature text ("arrow_right") overlapping the label. */
+    [data-testid="stIconMaterial"],
+    span[class*="material-symbols"],
+    span[class*="material-icons"] {
+      font-family: 'Material Symbols Rounded', 'Material Symbols Outlined',
+                   'Material Icons' !important;
+      font-size: 20px !important;
+      letter-spacing: normal !important;
+      text-transform: none !important;
+      line-height: 1 !important;
+      flex: 0 0 auto !important;
+    }
+    section[data-testid="stSidebar"] [data-testid="stExpander"] summary {
+      display: flex !important;
+      align-items: center !important;
+      gap: 8px !important;
+    }
     section[data-testid="stSidebar"] [data-testid="stExpander"] [data-testid="stExpanderDetails"] {
       padding: 4px 12px 12px !important;
       border-top: 1px solid var(--border) !important;
