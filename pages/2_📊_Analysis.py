@@ -113,7 +113,7 @@ with st.sidebar:
 # ─────────────────────────────────────────────
 st.markdown(f"""
 <div class="hero-wrap">
-  <div class="hero-badge">⬡ EGX30 AI FORECASTER · ANALYSIS</div>
+  <div class="hero-badge">⬡ EGX30 STOCHASTIC FORECASTER · ANALYSIS</div>
   <div class="hero-title">Historical Price Analysis</div>
   <div class="hero-sub">
     Price history · Moving averages · Return distribution<br>

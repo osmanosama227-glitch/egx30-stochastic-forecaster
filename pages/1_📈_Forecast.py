@@ -353,7 +353,7 @@ with st.sidebar:
 # ─────────────────────────────────────────────
 st.markdown(f"""
 <div class="hero-wrap">
-  <div class="hero-badge">⬡ EGX30 AI FORECASTER · v10.0</div>
+  <div class="hero-badge">⬡ EGX30 STOCHASTIC FORECASTER · v10.0</div>
   <div class="hero-title">Egyptian Market Intelligence</div>
   <div class="hero-sub">
     GBM · GJR-GARCH (skew-t) · Jump-Diffusion · ARIMA · Heston · Regime-Switching · Ensemble<br>
@@ -1395,7 +1395,7 @@ _conf_txt = "\n".join([
     "guarantee (exchangeability fails under regime change; small n).",
 ])
 
-report_text = f"""EGX30 AI FORECASTER — FORECAST SUMMARY REPORT
+report_text = f"""EGX30 STOCHASTIC FORECASTER — FORECAST SUMMARY REPORT
 {'=' * 60}
 Ticker:          {ticker} — {EGX30.get(ticker, ticker)}
 Generated:       {generated_at.strftime('%d %b %Y, %H:%M:%S')} Cairo

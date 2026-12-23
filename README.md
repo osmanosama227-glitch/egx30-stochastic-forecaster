@@ -4,7 +4,7 @@
 Statistical / stochastic models, not financial advice. No buy/sell recommendations are made or implied anywhere in this project.
 
 **Author:** Osman O. Hegazy
-**Live demo:** _TBD — link to be added after deployment decision_
+**Live demo:** https://egx30-stochastic-forecaster.streamlit.app/
 **Full results:** [RESULTS.md](RESULTS.md) · **Per-fold data:** [`results/`](results/)
 
 ## What this is, and why

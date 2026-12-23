@@ -186,7 +186,7 @@ with st.sidebar:
 # ─────────────────────────────────────────────
 st.markdown(f"""
 <div class="hero-wrap">
-  <div class="hero-badge">⬡ EGX30 AI FORECASTER · BACKTEST</div>
+  <div class="hero-badge">⬡ EGX30 STOCHASTIC FORECASTER · BACKTEST</div>
   <div class="hero-title">Walk-Forward Validation</div>
   <div class="hero-sub">
     Expanding-window, out-of-sample, no look-ahead. Each fold trains only on data

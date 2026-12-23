@@ -17,7 +17,7 @@ st.set_page_config(
 inject_css()
 
 with st.sidebar:
-    st.markdown('<div class="sidebar-title">⬡ EGX30 AI FORECASTER</div>', unsafe_allow_html=True)
+    st.markdown('<div class="sidebar-title">⬡ EGX30 STOCHASTIC FORECASTER</div>', unsafe_allow_html=True)
     st.markdown(
         '<div style="font-size:12px;color:#5a7a99;line-height:1.7;">'
         'Pick a page above — <b style="color:#e8f4ff;">Forecast</b>, '
@@ -28,7 +28,7 @@ with st.sidebar:
 
 st.markdown("""
 <div class="hero-wrap">
-  <div class="hero-badge">⬡ EGX30 AI FORECASTER · v10.0 — Market Intelligence &amp; Stochastic Risk Platform</div>
+  <div class="hero-badge">⬡ EGX30 STOCHASTIC FORECASTER · v10.0 — Market Intelligence &amp; Stochastic Risk Platform</div>
   <div class="hero-title">Egyptian Market Intelligence</div>
   <div class="hero-sub">
     Four independent pages, each with its own options in the sidebar:<br>
