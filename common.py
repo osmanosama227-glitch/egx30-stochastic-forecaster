@@ -199,9 +199,11 @@ def inject_css():
     /* Material icon ligatures (expander arrow etc.) must keep their icon
        font — the sidebar Inter rule above otherwise renders the raw
        ligature text ("arrow_right") overlapping the label. */
-    [data-testid="stIconMaterial"],
-    span[class*="material-symbols"],
-    span[class*="material-icons"] {
+    section[data-testid="stSidebar"] [data-testid="stIconMaterial"],
+    section[data-testid="stSidebar"] span[class*="material-symbols"],
+    .stApp [data-testid="stIconMaterial"],
+    .stApp span[class*="material-symbols"],
+    .stApp span[class*="material-icons"] {
       font-family: 'Material Symbols Rounded', 'Material Symbols Outlined',
                    'Material Icons' !important;
       font-size: 20px !important;
